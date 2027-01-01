@@ -2,7 +2,7 @@ import pygame
 import sys
 
 class Frame : 
-    def __init__(self, WIDTH, HEIGHT, title):
+    def __init__(self, WIDTH = 1920, HEIGHT = 1080, title = "미정"):
         self.WIDTH = WIDTH
         self.HEIGHT = HEIGHT
         self.title = title
